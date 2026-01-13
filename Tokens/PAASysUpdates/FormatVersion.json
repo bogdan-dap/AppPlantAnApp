@@ -1,0 +1,25 @@
+{
+  "globalId": "2a045e8a-cc7d-4378-8d88-01c5d9988375",
+  "namespace": {
+    "globalId": "576b8658-9953-499a-9630-ae0c77468164",
+    "name": "PAASysUpdates",
+    "description": "",
+    "isSystem": true
+  },
+  "name": "FormatVersion",
+  "description": "",
+  "defaultValue": "",
+  "cacheTimeSec": 60,
+  "cacheLayer": "user",
+  "replaceTokens": false,
+  "decodeHtml": false,
+  "stripHtmlTags": false,
+  "src": {
+    "type": "execworkflow",
+    "workflowUid": "1f497b52-dcd0-4450-bc0b-54a5ffc46eef",
+    "defaultOutputField": "Version",
+    "params": [
+      "ReleaseVersion"
+    ]
+  }
+}
